@@ -1,0 +1,111 @@
+
+/* =========================
+   DESIGN TOKENS
+========================= */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --page: #f7f7f2;
+  --surface: #ffffff;
+  --sidebar: #efeee7;
+  --surface-hover: #f4f5ef;
+  --rule: #e2e3da;
+
+  /* Text */
+  --ink: #262821;
+  --ink-soft: #575d51;
+  --muted: #6e7468;
+
+  /* Brand */
+  --primary: #536449;
+  --primary-bg: #e4eadf;
+
+  /* Semantic colours */
+  --overdue: #b42318;
+  --overdue-bg: #fdecec;
+
+  --blocked: #a15c07;
+  --blocked-bg: #fff0dc;
+
+  --progress: #2858a5;
+  --progress-bg: #eaf1ff;
+
+  --review: #7950a2;
+  --review-bg: #f1ebfa;
+
+  --done: #397344;
+  --done-bg: #e8f3e8;
+
+  --neutral-bg: #efefe9;
+
+  /* Typography */
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "Inter", Arial, sans-serif;
+
+  --text-xs: 10px;
+  --text-sm: 11px;
+  --text-md: 12px;
+  --text-base: 13px;
+  --text-lg: 18px;
+  --text-xl: 25px;
+  --text-display: 46px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  /* Border radius */
+  --radius-sm: 5px;
+  --radius-md: 6px;
+  --radius: 10px;
+  --radius-lg: 12px;
+
+  /* Layout */
+  --sidebar-width: 220px;
+}
+
+/* =========================
+   DARK THEME
+========================= */
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --page: #171916;
+  --surface: #22251f;
+  --sidebar: #1c1f19;
+  --surface-hover: #2c3028;
+  --rule: #383d33;
+
+  --ink: #f0f1e9;
+  --ink-soft: #c4c9bc;
+  --muted: #a0a698;
+
+  --primary: #b4c6a3;
+  --primary-bg: #34422d;
+
+  --overdue: #ff9b94;
+  --overdue-bg: #422522;
+
+  --blocked: #f4bf77;
+  --blocked-bg: #42331e;
+
+  --progress: #a2c4ff;
+  --progress-bg: #25354c;
+
+  --review: #d1b4f5;
+  --review-bg: #392c49;
+
+  --done: #a1d5a7;
+  --done-bg: #293e2c;
+
+  --neutral-bg: #30352c;
+}
