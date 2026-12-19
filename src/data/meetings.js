@@ -1,4 +1,3 @@
-
 export const meetings = [
   {
     id: "MT001",
@@ -14,11 +13,26 @@ export const meetings = [
       "Ananya Sharma",
     ],
     agenda: [
-      "Confirm revised website launch timeline",
-      "Review December campaign approval",
-      "Discuss outstanding retainer invoice",
-      "Confirm motion designer requirement",
-      "Discuss 2027 creative retainer",
+      {
+        text: "Confirm revised website launch timeline",
+        module: "clients",
+      },
+      {
+        text: "Review December campaign approval",
+        module: "projects",
+      },
+      {
+        text: "Discuss outstanding retainer invoice",
+        module: "finance",
+      },
+      {
+        text: "Confirm motion designer requirement",
+        module: "hiring",
+      },
+      {
+        text: "Discuss 2027 creative retainer",
+        module: "sales",
+      },
     ],
   },
   {
@@ -35,8 +49,14 @@ export const meetings = [
       "Neha Verma",
     ],
     agenda: [
-      "Review brand guidelines feedback",
-      "Discuss product explainer video",
+      {
+        text: "Review brand guidelines feedback",
+        module: "projects",
+      },
+      {
+        text: "Discuss product explainer video",
+        module: "projects",
+      },
     ],
   },
 ];

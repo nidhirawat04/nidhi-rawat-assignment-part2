@@ -1,4 +1,3 @@
-
 const statusLabels = {
   todo: "To do",
   in_progress: "In progress",
@@ -8,6 +7,7 @@ const statusLabels = {
   overdue: "Overdue",
   waiting_client: "Waiting on client",
   waiting_us: "Waiting on us",
+  active: "Active",
 };
 
 export default function StatusTag({ status }) {

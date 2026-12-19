@@ -5,8 +5,6 @@ import {
   Navigate,
 } from "react-router-dom";
 
-import Home from "./pages/Home";
-
 import {
   WorkspaceProvider,
 } from "./context/WorkspaceContext";
@@ -14,8 +12,10 @@ import {
 import AppLayout from "./components/layout/AppLayout";
 import RoleGuard from "./components/layout/RoleGuard";
 
+import Home from "./pages/Home";
 import DesignSystem from "./pages/DesignSystem";
-import PlaceholderPage from "./pages/PlaceholderPage";
+import ClientDetail from "./pages/ClientDetail";
+import ModulePage from "./pages/ModulePage";
 
 function App() {
   return (
@@ -23,14 +23,14 @@ function App() {
       <Routes>
         <Route element={<AppLayout />}>
 
-          <Route index element={<Home key="home" />} />
+          <Route index element={<Home />} />
 
           <Route
             path="projects"
             element={
-              <PlaceholderPage
-                title="Projects"
-                description="Track ongoing work, deadlines and deliverables."
+              <ModulePage
+                key="projects"
+                module="projects"
               />
             }
           />
@@ -38,20 +38,25 @@ function App() {
           <Route
             path="clients"
             element={
-              <PlaceholderPage
-                title="Clients"
-                description="Manage client relationships and conversations."
+              <ModulePage
+                key="clients"
+                module="clients"
               />
             }
           />
 
           <Route
+            path="clients/:clientId"
+            element={<ClientDetail />}
+          />
+          
+          <Route
             path="finance"
             element={
               <RoleGuard allowedRoles={["producer"]}>
-                <PlaceholderPage
-                  title="Finance"
-                  description="Track invoices, payments and outstanding balances."
+                <ModulePage
+                  key="finance"
+                  module="finance"
                 />
               </RoleGuard>
             }
@@ -61,9 +66,9 @@ function App() {
             path="hiring"
             element={
               <RoleGuard allowedRoles={["producer"]}>
-                <PlaceholderPage
-                  title="Hiring"
-                  description="Manage open roles and recruitment."
+                <ModulePage
+                  key="hiring"
+                  module="hiring"
                 />
               </RoleGuard>
             }
@@ -73,9 +78,9 @@ function App() {
             path="sales"
             element={
               <RoleGuard allowedRoles={["producer"]}>
-                <PlaceholderPage
-                  title="Sales"
-                  description="Track opportunities, proposals and deals."
+                <ModulePage
+                  key="sales"
+                  module="sales"
                 />
               </RoleGuard>
             }

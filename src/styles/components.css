@@ -472,3 +472,8 @@ input::placeholder {
     padding: 40px 16px;
   }
 }
+
+.status.active {
+  background: var(--done-bg);
+  color: var(--done);
+}
