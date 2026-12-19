@@ -1,0 +1,474 @@
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 38px;
+  padding: 9px 14px;
+
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+
+  font-size: 12px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--page);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background: var(--surface);
+  color: var(--ink-soft);
+}
+
+.btn-secondary:hover {
+  background: var(--surface-hover);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.input-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-field label {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+input,
+select,
+textarea {
+  min-width: 0;
+  min-height: 38px;
+  padding: 9px 12px;
+
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.input-wrapper input {
+  width: 100%;
+}
+
+input::placeholder {
+  color: var(--muted);
+}
+
+.input-wrapper svg {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.input-wrapper.has-icon input {
+  padding-left: 36px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+  min-width: 0;
+  padding: var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+.card-title {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 16px;
+}
+
+.summary-label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.summary-count {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.summary-description {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+
+/* =========================
+   STATUS TAG
+========================= */
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 5px 9px;
+  border-radius: var(--radius-sm);
+
+  background: var(--neutral-bg);
+  color: var(--ink-soft);
+
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status.todo {
+  background: var(--neutral-bg);
+  color: var(--ink-soft);
+}
+
+.status.in_progress,
+.status.waiting_us {
+  background: var(--progress-bg);
+  color: var(--progress);
+}
+
+.status.client_review,
+.status.waiting_client {
+  background: var(--review-bg);
+  color: var(--review);
+}
+
+.status.blocked {
+  background: var(--blocked-bg);
+  color: var(--blocked);
+}
+
+.status.done {
+  background: var(--done-bg);
+  color: var(--done);
+}
+
+.status.overdue {
+  background: var(--overdue-bg);
+  color: var(--overdue);
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.work-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.work-table th {
+  padding: 13px 16px;
+  background: var(--page);
+  color: var(--muted);
+
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.work-table td {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
+}
+
+.job-row:hover {
+  background: var(--surface-hover);
+}
+
+.job-title {
+  display: block;
+  padding: 0;
+  background: none;
+  border: none;
+
+  text-align: left;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.job-title:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.job-meta {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+
+/* =========================
+   TABS
+========================= */
+
+.quick-filters {
+  display: flex;
+  gap: 16px;
+  border-bottom: 1px solid var(--rule);
+  overflow-x: auto;
+}
+
+.filter-tab {
+  flex-shrink: 0;
+  padding: 12px 2px;
+
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.filter-tab:hover {
+  color: var(--ink);
+}
+
+.filter-tab.is-active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+  font-weight: 600;
+}
+
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.empty-state {
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.empty-icon {
+  display: grid;
+  place-items: center;
+
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 16px;
+
+  border-radius: 50%;
+  background: var(--primary-bg);
+  color: var(--primary);
+}
+
+.empty-state h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.empty-state p {
+  margin: 0 0 20px;
+  color: var(--muted);
+}
+
+
+/* =========================
+   ALERT
+========================= */
+
+.alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  padding: 14px;
+  border-radius: var(--radius-md);
+  font-size: 12px;
+}
+
+.alert svg {
+  flex-shrink: 0;
+}
+
+.alert strong {
+  display: block;
+  margin-bottom: 3px;
+  font-weight: 600;
+}
+
+.alert-info {
+  background: var(--progress-bg);
+  color: var(--progress);
+}
+
+.alert-warning {
+  background: var(--blocked-bg);
+  color: var(--blocked);
+}
+
+.alert-success {
+  background: var(--done-bg);
+  color: var(--done);
+}
+
+.alert-error {
+  background: var(--overdue-bg);
+  color: var(--overdue);
+}
+
+
+/* =========================
+   RESPONSIVENESS
+========================= */
+
+@media (max-width: 900px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .btn,
+  .filter-tab {
+    min-height: 44px;
+  }
+
+  input,
+  select,
+  textarea {
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .summary-grid {
+    gap: 10px;
+  }
+
+  .summary-count {
+    font-size: 30px;
+  }
+
+  .work-table,
+  .work-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .work-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .work-table .job-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+
+    padding: 16px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .work-table .job-row td {
+    display: block;
+    padding: 0;
+    border: none;
+    overflow-wrap: anywhere;
+  }
+
+  .work-table .job-row td:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .job-row td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 6px;
+
+    font-size: 10px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .empty-state {
+    padding: 40px 16px;
+  }
+}
